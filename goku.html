@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Jornada de Dragon Ball</title>
+    <style>
+        /* Cores Padrão: Laranja Turtle School (#FF6600), Azul (#003399), Amarelo Esfera (#FFCC00) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #FF6600, #FFCC00);
+            color: #003399;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 0px #fff;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .timeline-item {
+            background-color: #1e1e1e;
+            border-left: 5px solid #FF6600;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .timeline-item h2 {
+            color: #FFCC00;
+            margin-bottom: 0.5rem;
+            border-bottom: 2px solid #003399;
+            padding-bottom: 0.3rem;
+        }
+
+        .timeline-item img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border: 2px solid #FF6600;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #003399;
+            color: #fff;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #003399;
+            color: #FFCC00;
+            font-weight: bold;
+            margin-top: 3rem;
+            border-top: 4px solid #FF6600;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dragon Ball</h1>
+        <p>A Lendária Jornada de Son Goku</p>
+    </header>
+
+    <div class="container">
+
+        <article class="timeline-item">
+            <span class="badge">Dragon Ball Clássico</span>
+            <h2>O Início: A Busca pelas Esferas do Dragão</h2>
+            <img src="https://images.alphacoders.com/865/thumb-1920-86518.jpg" alt="Goku Criança e Bulma">
+            <p>
+                A história começa com Son Goku, um garoto com rabo de macaco que vive sozinho nas montanhas após a morte de seu avô Gohan. Sua vida muda completamente quando ele conhece Bulma, uma garota geniosa da cidade que está em busca das sete <strong>Esferas do Dragão</strong> — artefatos mágicos que, quando reunidos, realizam qualquer desejo através do dragão Shenlong.
+            </p>
+            <p>
+                Nessa jornada, Goku faz grandes amigos como Kuririn e Yamcha, e treina sob a tutela do Mestre Kame na Escola do Tartaruga, participando de seus primeiros Torneios de Artes Marciais.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="badge">Dragon Ball Z</span>
+            <h2>A Origem Saiyajin e a Ameaça do Espaço</h2>
+            <img src="https://images.alphacoders.com/161/thumb-1920-161048.jpg" alt="Saiyajins e Goku">
+            <p>
+                Já adulto e casado com Chichi (com quem tem o filho Gohan), Goku descobre sua verdadeira origem: ele é um guerreiro da raça extraterrestre <strong>Saiyajin</strong>, enviado à Terra quando bebê para destruí-la.
+            </p>
+            <p>
+                A Terra passa a ser alvo de ameaças universais. Primeiramente com a chegada de seu irmão Raditz e do Príncipe dos Saiyajins, Vegeta. Mais tarde, a batalha se expande para o espaço no planeta Namekusei, onde Goku enfrenta o tirano Freeza e desperta a lendária transformação de <strong>Super Saiyajin</strong>.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="badge">Dragon Ball Z</span>
+            <h2>Androides e o Torneio de Cell</h2>
+            <img src="https://images.alphacoders.com/605/thumb-1920-605711.jpg" alt="Gohan Super Saiyajin 2 vs Cell">
+            <p>
+                Um visitante do futuro, Trunks, alerta os Guerreiros Z sobre o surgimento de Androides mortais criados pelo cientista Dr. Gero. O maior perigo se materializa na forma de Cell, uma bio-criatura perfeita que organiza um torneio de artes marciais para decidir o destino do planeta.
+            </p>
+            <p>
+                Esta saga marca a ascensão de Gohan, que supera seus limites e alcança o estágio de Super Saiyajin 2 para derrotar o vilão.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="badge">Dragon Ball Z</span>
+            <h2>A Ameaça Mágica: Majin Boo</h2>
+            <img src="https://images.alphacoders.com/270/thumb-1920-270830.jpg" alt="Goku Super Saiyajin 3 e Majin Boo">
+            <p>
+                Anos de paz são interrompidos pelo despertar de Majin Boo, uma entidade mágica ancestral de puro caos e destruição. A saga apresenta novas técnicas lendárias, como a Fusão (Gotenks e Vegetto) e a transformação do Super Saiyajin 3 de Goku.
+            </p>
+            <p>
+                O destino do universo é finalmente decidido em uma batalha épica no planeta dos Kaioshins, onde Goku utiliza a energia de todos os habitantes da Terra para criar a Super Genki Dama.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="badge">Dragon Ball Super</span>
+            <h2>Deuses, Multiverso e o Instinto Superior</h2>
+            <img src="https://images.alphacoders.com/878/thumb-1920-878731.jpg" alt="Goku Instinto Superior e Deuses da Destruição">
+            <p>
+                A história continua expandindo os limites com a introdução de Bills, o Deus da Destruição, e o anjo Whis. Goku e Vegeta alcançam o nível divino com o Super Saiyajin Deus e Blue.
+            </p>
+            <p>
+                O ápice ocorre no <strong>Torneio do Poder</strong>, uma competição entre oito universos onde os perdedores são apagados. Goku alcança o estado supremo das artes marciais: o <em>Instinto Superior</em>.
+            </p>
+        </article>
+
+    </div>
+
+    <footer>
+        <p>Dragon Ball © Akira Toriyama / Bird Studio / Toei Animation</p>
+    </footer>
+
+</body>
+</html>
